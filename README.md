@@ -463,28 +463,6 @@ See the [`LICENSE`](LICENSE) file for the full license text.
 
 ---
 
-## ⭐ Portfolio
-
-Geniemusic is part of my personal software engineering portfolio.
-
-The project demonstrates practical experience with:
-
-```text
-Go
-├── Discord API
-├── Event-driven systems
-├── Concurrent state management
-├── Lavalink
-├── Audio streaming architecture
-├── Docker
-├── Environment configuration
-└── Production-oriented logging
-```
-
-If you find the project useful or interesting, consider giving it a ⭐ on GitHub.
-
----
-
 <p align="center">
   Built with ❤️ and Go by <strong>mvrjago</strong>
 </p>
